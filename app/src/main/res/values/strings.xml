@@ -1,0 +1,47 @@
+<resources>
+    <string name="app_name">Copiloto Conductor</string>
+    <string name="app_version_tag">v0.2 · Uber + inDrive</string>
+
+    <!-- Accessibility Service -->
+    <string name="accessibility_service_label">Copiloto Conductor · Uber + inDrive</string>
+    <string name="accessibility_service_description">Solo lectura local. Examina el texto visible en pantalla cuando aparece una oferta en Uber Driver o inDrive para evaluar su rentabilidad en menos de 3 segundos sin pulsar controles ni enviar datos fuera del dispositivo.</string>
+
+    <!-- Foreground Service Notification -->
+    <string name="notification_channel_name">Estado del lector Copiloto</string>
+    <string name="notification_channel_description">Notificación persistente y transparente mientras Copiloto Conductor monitorea Uber Driver e inDrive.</string>
+    <string name="notification_title_active">Copiloto Conductor activo (Uber + inDrive)</string>
+    <string name="notification_text_accessibility_only">Leyendo accesibilidad en Uber Driver e inDrive. OCR en espera de autorización.</string>
+    <string name="notification_text_full_mode">Uber + inDrive activos · Accesibilidad + OCR bajo demanda + Alerta flotante.</string>
+    <string name="notification_action_stop">Detener lector</string>
+    <string name="notification_action_ocr_once">Captura OCR única</string>
+
+    <!-- Navigation -->
+    <string name="nav_control">Control</string>
+    <string name="nav_rules">Reglas</string>
+    <string name="nav_test">Prueba</string>
+    <string name="nav_history">Registros</string>
+    <string name="nav_guide">HONOR</string>
+
+    <!-- Primary Actions -->
+    <string name="action_activate_reader">ACTIVAR LECTOR</string>
+    <string name="action_stop_reader">DETENER LECTOR</string>
+    <string name="action_capture_ocr_once">CAPTURA OCR ÚNICA</string>
+    <string name="action_request_capture">Autorizar captura</string>
+    <string name="action_open_accessibility">Abrir Accesibilidad</string>
+    <string name="action_open_overlay">Permitir flotante</string>
+    <string name="action_request_notifications">Permitir aviso</string>
+
+    <!-- Status Labels -->
+    <string name="status_reader_active">LECTOR ACTIVO</string>
+    <string name="status_reader_stopped">LECTOR DETENIDO</string>
+    <string name="status_permission_granted">CONCEDIDO</string>
+    <string name="status_permission_missing">PENDIENTE</string>
+    <string name="status_not_detected">No detectado</string>
+
+    <!-- Accessibility Content Descriptions -->
+    <string name="cd_reader_status_icon">Indicador de estado del lector</string>
+    <string name="cd_permission_icon">Estado de permiso del sistema</string>
+    <string name="cd_copy_logs">Copiar registro de eventos</string>
+    <string name="cd_clear_logs">Limpiar registro de eventos</string>
+    <string name="cd_delete_offer">Eliminar oferta guardada</string>
+</resources>

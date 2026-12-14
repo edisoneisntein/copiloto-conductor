@@ -1,0 +1,6 @@
+{
+  "name": "Copiloto Conductor",
+  "description": "Lector nativo local de ofertas para conductores mediante AccessibilityService, MediaProjection y ML Kit OCR.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
